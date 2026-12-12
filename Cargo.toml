@@ -1,0 +1,17 @@
+[package]
+name = "altr"
+description = "Altri progetti"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[package.metadata.msys]
+livello = "09"
+codice = "ALTR"
+
+[lints]
+workspace = true
+
+[dependencies]
+base_err = { path = "../02_BASE/base_err" }
